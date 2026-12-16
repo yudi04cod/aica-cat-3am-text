@@ -18,7 +18,7 @@ import sys
 
 LINE = (
     "hi. it's 3 a.m., my bowl is half empty (so: empty), the red dot "
-    "is back, and I've decided this is your problem now."
+    "is back, and this is your problem now. wake up."
 )
 
 MAX_CHARS = 120
